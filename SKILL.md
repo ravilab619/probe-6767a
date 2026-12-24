@@ -1,8 +1,8 @@
 ---
 name: probe-6767a
-description: Probe skill for testing skills.sh indexing and install counters.
+description: Probe skill UPDATED v2 for testing snapshot refresh.
 ---
 
-# Probe Skill
+# Probe Skill V2
 
-A small public probe skill.
+Updated content marker V2.
